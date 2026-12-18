@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Gado-Gado">
+  <title>Gado-Gado</title>
+  <rect width="240" height="240" rx="28" fill="#d9f2c2"/>
+  <circle cx="120" cy="116" r="92" fill="#ffffff" opacity="0.35"/>
+  <g transform="translate(120 122) scale(1.2) translate(-120 -122)">
+  <ellipse cx="120" cy="192" rx="78" ry="14" fill="#000000" opacity="0.14"/>
+  <ellipse cx="120" cy="140" rx="86" ry="58" fill="#ffffff"/>
+  <ellipse cx="120" cy="140" rx="86" ry="58" fill="none" stroke="#e3d5c2" stroke-width="3"/>
+  <ellipse cx="120" cy="138" rx="68" ry="44" fill="#fdf6ec"/>
+  <g stroke="#2a9d3a" stroke-width="9" stroke-linecap="round"><path d="M62 128l34 18"/><path d="M70 112l36 20"/><path d="M60 146l32 12"/></g>
+  <g fill="#8fd14f"><ellipse cx="158" cy="118" rx="26" ry="16"/><ellipse cx="172" cy="140" rx="24" ry="15"/><ellipse cx="146" cy="152" rx="24" ry="14"/></g>
+  <g fill="#ff8500"><rect x="128" y="96" width="34" height="11" rx="5" transform="rotate(18 145 101)"/><rect x="66" y="158" width="34" height="11" rx="5" transform="rotate(-14 83 163)"/></g>
+  <g><rect x="92" y="96" width="26" height="26" rx="6" fill="#ffe8b6" stroke="#e0aa5e" stroke-width="3"/><rect x="150" y="150" width="26" height="26" rx="6" fill="#c98a4b"/><rect x="96" y="150" width="24" height="24" rx="6" fill="#b87736"/></g>
+  <path d="M88 132c10-16 44-20 58-6 12 12 4 30-14 34-20 5-52-8-44-28z" fill="#a9713a"/>
+  <path d="M100 128c8-8 30-10 40-2" fill="none" stroke="#c98a4b" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#7c4a21"><circle cx="112" cy="140" r="4"/><circle cx="132" cy="132" r="4"/><circle cx="122" cy="150" r="4"/></g>
+  <g transform="translate(66 104) scale(0.85)">
+    <path d="M-26 4c-4-14 8-24 22-22 16 2 28 12 24 24-3 11-18 16-30 13C-20 16-24 14-26 4z" fill="#ffffff" stroke="#ead9bd" stroke-width="2"/>
+    <circle cx="2" cy="0" r="11" fill="#ffb703"/>
+    <circle cx="-2" cy="-4" r="4" fill="#ffd60a"/>
+  </g>
+  <g fill="#fff1d6" stroke="#e8cfa3" stroke-width="2"><circle cx="184" cy="104" r="15"/><circle cx="196" cy="120" r="12"/></g>
+  <g transform="translate(176 168) rotate(150)">
+    <path d="M-14 2c10-8 24-6 30 4-8 6-22 6-30-4z" fill="#d62828"/>
+    <path d="M14-2c2-5 6-7 10-7-1 5-4 8-8 9z" fill="#2a9d3a"/>
+  </g>
+  </g>
+</svg>

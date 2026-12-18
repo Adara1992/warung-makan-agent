@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Ayam Geprek">
+  <title>Ayam Geprek</title>
+  <rect width="240" height="240" rx="28" fill="#ffd6c2"/>
+  <circle cx="120" cy="116" r="92" fill="#ffffff" opacity="0.35"/>
+  <g transform="translate(120 122) scale(1.2) translate(-120 -122)">
+  <ellipse cx="120" cy="194" rx="78" ry="14" fill="#000000" opacity="0.14"/>
+  <ellipse cx="120" cy="142" rx="86" ry="58" fill="#ffffff"/>
+  <ellipse cx="120" cy="142" rx="86" ry="58" fill="none" stroke="#e3d5c2" stroke-width="3"/>
+  <ellipse cx="120" cy="140" rx="68" ry="44" fill="#fdf6ec"/>
+  <path d="M44 158c2-26 20-42 42-42 20 0 34 14 36 34-10 12-24 18-40 18s-30-4-38-10z" fill="#fff6e3" stroke="#e3cf9f" stroke-width="3"/>
+  <path d="M56 150c4-16 16-26 30-26" fill="none" stroke="#eadfc8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M104 158c-6-34 14-62 44-64 30-2 50 20 46 46-3 22-24 34-48 34s-38-4-42-16z" fill="#e89b3c"/>
+  <path d="M116 146c-2-24 12-42 34-44 20-2 34 12 32 30-2 16-18 26-36 26s-28-4-30-12z" fill="#f4b04a"/>
+  <g fill="#c9741c"><circle cx="132" cy="122" r="6"/><circle cx="162" cy="112" r="6"/><circle cx="150" cy="142" r="6"/><circle cx="122" cy="146" r="5"/><circle cx="176" cy="134" r="5"/></g>
+  <path d="M118 116c12-14 40-16 52-4 10 10 2 24-14 28-18 4-46-8-38-24z" fill="#d62828"/>
+  <g fill="#ff8fa3"><circle cx="136" cy="118" r="4"/><circle cx="154" cy="126" r="4"/><circle cx="144" cy="110" r="3"/></g>
+  <g fill="#ffe8b6"><circle cx="128" cy="126" r="3"/><circle cx="162" cy="116" r="3"/></g>
+  <g><circle cx="58" cy="176" r="13" fill="#b7e4a8"/><circle cx="58" cy="176" r="9" fill="#e9f9df"/><circle cx="84" cy="182" r="11" fill="#b7e4a8"/><circle cx="84" cy="182" r="7" fill="#e9f9df"/></g>
+  <path transform="translate(196 168) rotate(30)" d="M0-14C10-6 12 6 0 16C-12 6-10-6 0-14z" fill="#2a9d3a"/>  <path transform="translate(178 182) rotate(70)" d="M0-14C10-6 12 6 0 16C-12 6-10-6 0-14z" fill="#2a9d3a"/>  <g transform="translate(66 100) rotate(-20)">
+    <path d="M-14 2c10-8 24-6 30 4-8 6-22 6-30-4z" fill="#d62828"/>
+    <path d="M14-2c2-5 6-7 10-7-1 5-4 8-8 9z" fill="#2a9d3a"/>
+  </g>
+  </g>
+</svg>

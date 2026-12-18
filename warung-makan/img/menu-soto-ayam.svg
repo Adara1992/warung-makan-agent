@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Soto Ayam">
+  <title>Soto Ayam</title>
+  <rect width="240" height="240" rx="28" fill="#fff0b3"/>
+  <circle cx="120" cy="116" r="92" fill="#ffffff" opacity="0.35"/>
+  <g transform="translate(120 122) scale(1.2) translate(-120 -122)">
+
+  <ellipse cx="120" cy="196" rx="76" ry="13" fill="#000000" opacity="0.14"/>
+  <path d="M40 108h160c0 46-34 82-80 82s-80-36-80-82z" fill="#0e7c86"/>
+  <path d="M40 108h160c0 10-2 20-6 28H46c-4-8-6-18-6-28z" fill="#0a5f67"/>
+  <ellipse cx="120" cy="108" rx="80" ry="20" fill="#ffc61a"/>
+  <ellipse cx="120" cy="106" rx="68" ry="15" fill="#ffd23f"/>
+  <g stroke="#fff3d6" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M66 104c12-6 24 4 36-2"/><path d="M112 112c14-6 26 2 40-3"/><path d="M84 114c10-4 20 3 30-1"/>
+  </g>
+  <g fill="#f4a259"><ellipse cx="92" cy="100" rx="16" ry="7"/><ellipse cx="140" cy="98" rx="18" ry="7"/><ellipse cx="118" cy="112" rx="15" ry="6"/></g>
+  <g><ellipse cx="158" cy="108" rx="17" ry="12" fill="#ffffff"/><circle cx="158" cy="107" r="7" fill="#ffb703"/></g>
+  <g><path d="M52 96a20 20 0 0 1 28-14l-14 18z" fill="#57cc4f"/><path d="M58 94a14 14 0 0 1 18-9l-9 12z" fill="#d8f7c3"/></g>
+  <g fill="#2a9d3a"><circle cx="104" cy="96" r="4"/><circle cx="128" cy="104" r="4"/><circle cx="76" cy="112" r="4"/></g>
+  <g fill="#d62828"><circle cx="116" cy="100" r="4"/><circle cx="88" cy="110" r="4"/><circle cx="146" cy="114" r="4"/></g>
+  <rect x="88" y="188" width="64" height="10" rx="5" fill="#0a5f67"/>
+  <path d="M92 66c-6-10 6-14 0-24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>  <path d="M120 58c-6-10 6-14 0-24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>  <path d="M148 66c-6-10 6-14 0-24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  </g>
+</svg>

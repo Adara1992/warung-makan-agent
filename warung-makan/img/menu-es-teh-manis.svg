@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Es Teh Manis">
+  <title>Es Teh Manis</title>
+  <rect width="240" height="240" rx="28" fill="#cdeac0"/>
+  <circle cx="120" cy="116" r="92" fill="#ffffff" opacity="0.35"/>
+  <g transform="translate(120 122) scale(1.2) translate(-120 -122)">
+
+  <ellipse cx="120" cy="206" rx="58" ry="11" fill="#000000" opacity="0.14"/>
+  <path d="M138 34l14 8-34 66-12-6z" fill="#d62828"/>
+  <path d="M138 34l14 8-8 16-14-8z" fill="#ef476f"/>
+  <path d="M72 66h96l-10 128c-1 10-8 16-18 16H100c-10 0-17-6-18-16z" fill="#ffffff" opacity="0.55"/>
+  <path d="M76 84h88l-8 108c-1 8-7 12-15 12H99c-8 0-14-4-15-12z" fill="#c96a1b"/>
+  <path d="M76 84h88l-2 26H78z" fill="#e07a2f"/>
+  <g fill="#ffffff" opacity="0.9">
+    <rect x="88" y="96" width="26" height="26" rx="7" transform="rotate(-12 101 109)"/>
+    <rect x="126" y="104" width="26" height="26" rx="7" transform="rotate(14 139 117)"/>
+    <rect x="102" y="138" width="26" height="26" rx="7" transform="rotate(8 115 151)"/>
+    <rect x="134" y="152" width="22" height="22" rx="6" transform="rotate(-10 145 163)"/>
+  </g>
+  <path d="M72 66h96l-10 128c-1 10-8 16-18 16H100c-10 0-17-6-18-16z" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <g fill="#ffffff" opacity="0.85"><circle cx="88" cy="178" r="4"/><circle cx="152" cy="140" r="4"/><circle cx="96" cy="196" r="3"/></g>
+  <path transform="translate(66 62) rotate(-35)" d="M0-14C10-6 12 6 0 16C-12 6-10-6 0-14z" fill="#2a9d3a"/>  <path transform="translate(84 52) rotate(15)" d="M0-14C10-6 12 6 0 16C-12 6-10-6 0-14z" fill="#2a9d3a"/>
+  </g>
+</svg>
